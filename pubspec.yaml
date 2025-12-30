@@ -1,0 +1,38 @@
+name: dopa_pet
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_riverpod: ^2.6.1
+  shared_preferences: ^2.3.3
+  percent_indicator: ^4.2.5
+  intl: ^0.20.2
+  google_fonts: ^6.3.0
+
+  # ▼ 아래 줄 추가!
+  image_picker: ^1.0.7
+  # ▼ 아래 2줄 추가!
+  path_provider: ^2.1.2  # 파일 저장용
+  # wallpaper_manager_flutter: ^3.0.1
+  # ▼ [추가] 데이터 저장용 패키지
+  # shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ▼ 아래 부분이 주석이 풀려있고, 줄이 맞아야 합니다.
+  assets:
+    - assets/images/
